@@ -52,7 +52,7 @@ libgetext
 libopenal (optional for sound)
 
 #prepare systems settings
-aclocal  (regenerates the .M4 file)
+aclocal -I m4
 autoconf 
 automake --add-missing
 
