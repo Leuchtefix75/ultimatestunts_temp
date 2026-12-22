@@ -63,6 +63,7 @@ export CPPFLAGS='-Ofast -fpermissive -fsigned-char -rpath' #not needed, just to 
 ../configure --prefix=/home/pi/Desktop/STUNTS
 #if ' make clean ' and new run of ../configure don't work, ' rmdir build --ignore-fail-on-non-empty '
 sudo apt update && sudo apt install gettext libgettextpo-dev autopoint
+autoupdate
 autopoint --force
 autoreconf -fi
 
