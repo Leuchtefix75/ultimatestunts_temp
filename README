@@ -54,7 +54,7 @@ libopenal (optional for sound)
 #prepare systems settings
 aclocal -I m4
 autoconf 
-automake --add-missing
+automake --foreign --add-missing --copy
 
 #prepare compiler settings
 mkdir build
