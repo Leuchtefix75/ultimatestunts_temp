@@ -60,7 +60,8 @@ automake --foreign --add-missing --copy
 mkdir build
 cd build
 export CPPFLAGS='-Ofast -fpermissive -fsigned-char -rpath' #not needed, just to try a diffrence
-../configure --prefix=/home/pi/Desktop/STUNTS
+../configure --target=arm-linux-gnueabihf --prefix=/home/pi/Desktop/STUNTS 
+
 #if ' make clean ' and new run of ../configure don't work, ' rmdir build --ignore-fail-on-non-empty '
 sudo apt update && sudo apt install gettext libgettextpo-dev autopoint
 autoupdate
